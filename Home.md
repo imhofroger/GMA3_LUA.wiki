@@ -25,6 +25,17 @@ end
 return MyMain  
 ```
 ### Popup Inbox
+```Lua
+local function MyMain(display_handle)
+
+local choise = {"Option 1","Option 2"};
+local ret = PopupInput("Select Option", display_handle, choise);
+
+Printf(ret)  
+
+end
+return MyMain 
+```
 
 Syntax:
 ```Lua
