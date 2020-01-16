@@ -24,6 +24,19 @@ local function MyMain(display_handle)
 end
 return MyMain  
 ```
+### Popup Inbox
+
+Syntax:
+```Lua
+PopupInput (
+ [string:title],UIcaller:lightuserdata,
+ table:{
+  {'str'|'int'|'lua'|'handle', name, type-dependent}
+ }
+ [,string:selectedValue[,integer:x,integer:y]]
+)
+returns string:value
+```
 
 ### MessageBox - Configurable
 ```Lua
