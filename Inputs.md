@@ -1,4 +1,4 @@
-### Easy Textinput - OpenScreen Tastatur
+### Easy Textinput - Open Screen Tastatur
 ```Lua
 local function MyMain(display_handle)
  TextInput ("hallo", "velo")
