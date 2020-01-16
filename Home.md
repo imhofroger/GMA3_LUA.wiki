@@ -28,16 +28,23 @@ return MyMain
 ### MessageBox - Configurable
 ```Lua
 local function MyMain(display_handle)
- MessageBox(
+local return = MessageBox(
   {
    title='Test',
    message='Hello World! Im Close in 10 seconds',
    timeout=10000,
    commands={
-    {name='Close'}
+    {name='Close', value=1234}
    }
   }
- )
+ );
+
+if(return.result==1234) then
+ Printf("Button Pressed")
+elseif(return.result==0) then
+ Printf("Time's up")
+end
+
 end
 return MyMain 
 ```
