@@ -40,9 +40,9 @@ MessageBox (
   {
     title:string,
     [ backColor:string,]
-    [,timeout:number (ms)]
-    [,timeoutResultCancel:boolean]
-    [,timeoutResultID:number]
+    [ timeout:number (ms),]
+    [ timeoutResultCancel:boolean,]
+    [ timeoutResultID:number,]
     [ icon:string,]
     [ titleTextColor:string,]
     [ messageTextColor:string,]
