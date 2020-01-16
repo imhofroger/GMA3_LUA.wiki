@@ -1,5 +1,12 @@
 Welcome to the GMA3_LUA wiki!
 
+# Print's
+
+```Lua
+Echo ("Echo Text") --Prints information on system console. In yellow
+ErrEcho ("ErrEcho Text")  --Prints error Information on system console. In red
+Printf ("Printf Text") --Prints information on commandline. In white
+```
 # Inputs
 
 ### Easy Textinput - Open Screen Tastatur
